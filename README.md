@@ -6,7 +6,7 @@ I build JavaScript applications in Karachi, Pakistan. This portfolio walks throu
 
 | [StockGo](https://abdul-samad-web.abdul-samad-4313.chatgpt.site/stockgo/) | [SHOP.CO](https://abdul-samad-web.abdul-samad-4313.chatgpt.site/shop-co/) | [MaintainIQ](https://abdul-samad-web.abdul-samad-4313.chatgpt.site/maintainiq/) |
 | --- | --- | --- |
-| ![Wholesale auction](stockgo.webp) | ![T-shirt size selection](shop-co.webp) | ![Equipment QR lookup](maintainiq.webp) |
+| ![Wholesale auction](images/stockgo.webp) | ![T-shirt size selection](images/shop-co.webp) | ![Equipment QR lookup](images/maintainiq.webp) |
 | Raise a bid and see the price update for another buyer. | Change size and quantity to recalculate the cart total. | Simulate a QR scan to view a motor’s service history. |
 | [Marketplace code](https://github.com/samadk34567l-stack/stock_go) | [Storefront code](https://github.com/samadk34567l-stack/full-stack-Ecommerece) | [Dashboard code](https://github.com/samadk34567l-stack/Maintain-IQ-web-app) |
 

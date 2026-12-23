@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdul-samad-web.abdul-samad-4313.chatgpt.site/sitemap.xml
